@@ -1,0 +1,31 @@
+{
+  "name": "pair-launch-motion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Data-driven Remotion template that renders trading-pair launch announcements (16:9, 9:16, 1:1) to MP4.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render PairLaunch out/pair-launch.mp4",
+    "render:all": "node scripts/render-all.mjs",
+    "still": "remotion still PairLaunch out/poster.png --frame=150",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.414",
+    "@remotion/cli": "4.0.414",
+    "@remotion/fonts": "4.0.414",
+    "@remotion/renderer": "4.0.414",
+    "@remotion/zod-types": "4.0.414",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.414",
+    "zod": "3.22.3"
+  },
+  "devDependencies": {
+    "@fontsource/manrope": "5.1.0",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "typescript": "5.6.3"
+  }
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "base": { "symbol": "SOL", "color": "#9945FF", "color2": "#14F195" },
+    "quote": { "symbol": "USDC", "color": "#2775CA", "color2": "#5AA9F2" }
+  },
+  {
+    "base": { "symbol": "ETH", "color": "#627EEA", "color2": "#C0CBF6" },
+    "quote": { "symbol": "USDC", "color": "#2775CA", "color2": "#5AA9F2" },
+    "accent": "#8FA8FF"
+  },
+  {
+    "base": { "symbol": "JLP", "color": "#C7F284", "color2": "#2E9F6B" },
+    "quote": { "symbol": "SOL", "color": "#9945FF", "color2": "#14F195" },
+    "subtitle": "pair trading is live on Orbit",
+    "accent": "#C7F284"
+  },
+  {
+    "base": { "symbol": "WBTC", "color": "#F7931A", "color2": "#FFC56B" },
+    "quote": { "symbol": "USDC", "color": "#2775CA", "color2": "#5AA9F2" },
+    "accent": "#F7B24A"
+  }
+]
